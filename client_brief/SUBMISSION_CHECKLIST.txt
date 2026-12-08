@@ -1,0 +1,5 @@
+Submit one Google Drive folder link with authorized reviewer Viewer access by 07 December 2026.
+Include COMPLETION_NOTE.txt containing GitHub repository URL (reviewer must have access), actual test results and any limitations.
+Include README.md (also in repository) explaining installation, local run, component structure and responsive implementation.
+Include screenshots desktop_1440.png, tablet_768.png and mobile_390.png showing your implemented UI, or one responsive screen recording. Do not submit the reference images as testing evidence.
+Repository must contain complete source, JSON assets and dependency configuration; omit secrets, node_modules and build artifacts.

@@ -1,0 +1,29 @@
+GROWTH COMMERCE — DASHBOARD DELIVERY NOTES
+
+Included in this source package:
+- Responsive React + Vite single-page sales dashboard.
+- Functional components: DashboardLayout, MetricCard, SalesChart and TransactionTable.
+- Four supplied November 2026 summary metrics and 48 mock transaction records.
+- Product/transaction search, payment-status filter and reset control.
+- Weekly paid-sales visualization.
+- Download CSV action that exports the currently filtered transaction rows, including headers, IDs, dates, products, quantities, INR amounts and payment statuses.
+- Desktop fixed navigation, mobile navigation, 12-column content grid and horizontally scrollable transaction table on narrow screens.
+- README with setup, run, build and project-structure instructions.
+
+Data note:
+Transaction IDs, dates, quantities, amounts and payment statuses from the supplied mock data are retained. Product names use organic cosmetics/wellness examples to match the client business context. KPI values remain static as supplied; table filtering does not alter KPI values.
+
+Verification status:
+- Source archive and required project files inspected.
+- Mock data JSON parses successfully; 48 records are present (29 Paid, 10 Pending, 9 Refunded).
+- npm install was attempted in the preparation environment but could not complete because package registry access timed out. Therefore a production build is NOT claimed as verified here.
+- Browser runtime, CSV download interaction and responsive viewport checks must be confirmed locally before submission.
+
+Before submission:
+1. In the project folder, run: npm install
+2. Run: npm run build (must complete successfully).
+3. Run: npm run dev and test the Download CSV button with All, Paid, Pending and Refunded filters.
+4. Check the browser console and inspect desktop (1440px), tablet (768px), mobile (390px) and narrow mobile (320px).
+5. Capture actual screenshots in evidence/: desktop_1440.png, tablet_768.png, mobile_390.png and mobile_320.png. Do not use the supplied client reference images as evidence.
+6. Push the complete source and package-lock.json to your authorized GitHub repository.
+7. Add your real GitHub repository URL and actual test outcomes here. No repository URL or test result has been fabricated.

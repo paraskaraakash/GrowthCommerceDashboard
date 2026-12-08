@@ -1,0 +1,10 @@
+Install Node.js 22 and npm. Open terminal in INPUT_FILES/react_starter. Run npm install, npm run dev, open the local URL printed by Vite. Run npm run build before submission; npm run preview previews build. Commit source and lockfile, not node_modules/dist. Use own authorized GitHub account; share repository with reviewer.
+Acceptance checks (record actual outcomes in README):
+1. Four supplied metrics display correctly.
+2. All 48 transactions and six columns are accessible; correct labels and currency.
+3. Desktop 1440px: navigation and content, 12-column grid, four cards in a row.
+4. Tablet 768px: cards wrap, no page overflow.
+5. Mobile 390px and 320px: navigation adapts, table scrolls inside its region, no content cut off.
+6. Keyboard focus is visible and table headings are semantic.
+7. PascalCase functional components DashboardLayout, MetricCard, TransactionTable; meaningful hook; no external UI library and no unnecessary inline styles.
+8. Build succeeds; inspect browser console and fix errors. Capture actual screenshots at desktop, tablet and mobile or one screen recording demonstrating these widths. Include README instructions and evidence filenames.
