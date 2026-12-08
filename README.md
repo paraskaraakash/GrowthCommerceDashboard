@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Growth Commerce — Sales Overview Dashboard
 
 Responsive React + Vite admin dashboard for Growth Ecommerce Store Global, an organic cosmetics and wellness store.
@@ -66,3 +67,7 @@ public/
 
 ## Verification
 Run `npm install` and `npm run build` locally before submission. The CSV export uses the rows currently visible after search and payment-status filtering. Then run `npm run dev` and inspect the browser console at desktop (1440px), tablet (768px), and mobile (390px and 320px) widths. Capture screenshots from the actual running app in `evidence/`. Do not submit client reference images as test evidence.
+=======
+# GrowthCommerceDashboard
+Responsive React + Vite Sales Overview Dashboard for Growth Ecommerce Store Global, featuring sales metrics, transaction logs, search, filters and CSV export.
+>>>>>>> 8505d33d8b9a15f988d3cc9fb9f93e6ec2248cc0
